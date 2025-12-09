@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://getbootstrap.com/docs/5.3/assets/css/docs.css" rel="stylesheet">
+    <title>Bootstrap Example</title>
+    
+    
+  </head>
+  <body class="p-3 m-0 border-0 bd-example m-0 border-0">
+  <div class="progress-container">
+  <!-- Hidden Radio Buttons -->
+  <input type="radio" name="step" id="step1" checked>
+  <input type="radio" name="step" id="step2">
+  <input type="radio" name="step" id="step3">
+
+  <!-- Steps -->
+  <div class="steps">
+    <label for="step1" class="step">1</label>
+    <div class="line"></div>
+    <label for="step2" class="step">2</label>
+    <div class="line"></div>
+    <label for="step3" class="step">3</label>
+  </div>
+</div>
+
+<style>
+.progress-container {
+  max-width: 500px;
+  margin: auto;
+}
+
+input[type="radio"] {
+  display: none;
+}
+
+.steps {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.step {
+  width: 40px;
+  height: 40px;
+  background-color: #d9d9d9;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.line {
+  flex: 1;
+  height: 4px;
+  background-color: #d9d9d9;
+  
+  transition: 0.3s;
+}
+
+/* Step 1 Active */
+#step1:checked ~ .steps label[for="step1"] {
+  background-color: #007bff;
+}
+
+/* Step 2 Active */
+#step2:checked ~ .steps label[for="step1"],
+#step2:checked ~ .steps label[for="step2"] {
+  background-color: #007bff;
+}
+#step2:checked ~ .steps .line:nth-of-type(1) {
+  background-color: #007bff;
+}
+
+/* Step 3 Active */
+#step3:checked ~ .steps label[for="step1"],
+#step3:checked ~ .steps label[for="step2"],
+#step3:checked ~ .steps label[for="step3"] {
+  background-color: #007bff;
+}
+#step3:checked ~ .steps .line {
+  background-color: #007bff;
+}
+</style>
+
+
+
+  </body>
+</html>

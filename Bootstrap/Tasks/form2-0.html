@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Personal Details Form 1</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://getbootstrap.com/docs/5.3/assets/css/docs.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script> -->
+     <style>
+     .progress-container {
+        max-width: 350px;
+        margin: auto;
+      }
+
+     #step1,#step2,#step3 {
+        display: none;
+     }
+
+     .steps {
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+     }
+
+     .step {
+        width: 40px;
+        height: 40px;
+        background-color: #d9d9d9;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+        color: #fff;
+        cursor: pointer;
+      }
+
+      .line {
+         flex: 1;
+         height: 4px;
+         background-color: #d9d9d9;
+     }
+     a{
+        text-decoration: none;
+        color: #ffffff;
+     }
+     /* Step 1 Active */
+     #step1:checked ~ .steps label[for="step1"] {
+          background-color: #007bff;
+     }
+    </style>
+</head>
+<body style="background-color: #ffffff;">
+    <div class="mx-5 mt-2 pt-4 col-md-11 col-lg-11 rounded" style="background: radial-gradient(circle, #d6d4cb,#eec67d);">
+        <h2 class="text-center"> Let's get you started</h2>
+        <p class="text-center">Enter the details to get going</p>
+        <!-- progress bar -->
+        <div class="progress-container my-2">
+            <!-- Hidden Radio Buttons -->
+            <input type="radio" id="step1" checked>
+            <input type="radio" id="step2">
+            <input type="radio" id="step3">
+
+            <!-- Steps -->
+            <div class="steps">
+                  <label for="step1" class="step">1</label>
+                  <div class="line"></div>
+                  <label for="step2" class="step"><a href="/Tasks/form2-1.html">2</a></label>
+                  <div class="line"></div>
+                  <label for="step3" class="step"><a href="/Tasks/form2-2.html">3</a></label>
+            </div>
+        </div>
+    <!-- form data start -->
+        <div class="row d-flex mx-5 ">
+          <form>  
+            <!-- first and last name -->
+            <div class="row justify-content-center">
+                <div class="col-lg-5 mb-1">
+                    <div class="form-control-sm">
+                       <label for="fname">First Name*</label>
+                       <input type="text" class="form-control" id="fname" placeholder="Enter your First Name">  
+                    </div>
+                </div>
+                <div class="col-lg-5 mb-1">
+                    <div class="form-control-sm">
+                       <label for="lname">Last Name*</label>
+                       <input type="text" class="form-control" id="lname" placeholder="Enter your Last Name">
+                    </div>     
+                </div>
+            </div>
+            <!-- gender and dob -->
+            <div class="row justify-content-center">
+                <div class="col-lg-5 mb-1">
+                    <div class="form-control-sm">
+                       <label for="gender">Gender*</label>
+                       <select class="form-select" id="gender">
+                          <option selected>Choose...</option>
+                           <option value="1">Male</option>
+                           <option value="2">Female</option>
+                          <option value="3">Other</option>
+                       </select>
+                    </div>
+                </div>
+                <div class="col-lg-5 mb-1">
+                    <div class="form-control-sm">
+                       <label for="dob">Date of Birth*</label>
+                       <input type="date" class="form-control" id="dob">
+                    </div>     
+                </div>
+            </div>
+            <!-- mother/father first and last name -->
+            <div class="row justify-content-center">
+                <div class="col-lg-5 mb-1">
+                    <div class="form-control-sm">
+                       <label for="fname">Mother/Father's First Name*</label>
+                       <input type="text" class="form-control" id="fname" placeholder="First Name">  
+                    </div>
+                </div>
+                <div class="col-lg-5 mb-1">
+                    <div class="form-control-sm">
+                       <label for="lname">Last Name*</label>
+                       <input type="text" class="form-control" id="lname" placeholder="Last Name">
+                    </div>     
+                </div>
+            </div>
+            <!-- email address -->
+            <div class="row justify-content-center"> 
+                <div class="col-lg-10 mb-1">
+                <div class="form-control-sm">
+                   <label for="email">Email address*</label>
+                   <input type="email" class="form-control" id="email" placeholder="Enter your Email address">                
+                </div>
+                </div>
+            </div>
+
+            <!-- pin code and country -->
+            <div class="row justify-content-center">
+                <div class="col-lg-5 mb-1">
+                    <div class="form-control-sm">
+                       <label for="pcode">Pin Code*</label>
+                       <input type="text" class="form-control" id="pcode" placeholder="Enter your area's Pin Code">  
+                    </div>
+                </div>
+                <div class="col-lg-5 mb-1">
+                    <div class="form-control-sm">
+                       <label for="cname">Country*</label>
+                       <select class="form-select" id="cname">
+                          <option selected>Select...</option>
+                           <option value="1">India</option>
+                           <option value="2">USA</option>
+                          <option value="3">Japan</option>
+                       </select>
+                    </div>     
+                </div>
+            </div>
+            <!-- time zone and phone number -->
+            <div class="row justify-content-center">
+                <div class="col-lg-5 mb-1">
+                    <div class="form-control-sm">
+                       <label for="timez">Time Zone*</label>
+                       <select class="form-select" id="timez">
+                          <option selected>Select...</option>
+                           <option value="1">India</option>
+                           <option value="2">USA</option>
+                          <option value="3">Japan</option>
+                       </select>
+                    </div>
+                </div>
+                <div class="col-lg-5 mb-3">
+                    <div class="form-control-sm">
+                       <label for="phonen">Phone Number(Include country code)*</label>
+                       <input type="text" class="form-control" id="phonen" placeholder="Last Name">
+                    </div>     
+                </div>
+            </div>
+            <!-- Button -->
+             <a href="/Tasks/form2-1.html"><button type="button" class="btn btn-primary mt-3 position-relative bottom-0 start-50 translate-middle" style="width: 70px; ;">Next</button></a>
+          </form>
+        </div>
+    </div>
+    
+</body>
+</html>
